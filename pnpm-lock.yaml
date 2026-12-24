@@ -36,7 +36,7 @@ importers:
         specifier: ^10.2.1
         version: 10.2.1
       playwright-chromium:
-        specifier: ^1.65.2
+        specifier: ^1.66.0
         version: 1.66.0
       typescript:
         specifier: ^7.0.2
